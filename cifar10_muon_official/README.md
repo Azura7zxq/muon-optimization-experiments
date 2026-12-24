@@ -2,7 +2,6 @@
 
 训练调用 torch.optim.SGD、torch.optim.AdamW 和 torch.optim.Muon。三组卷积均以相同的二维叶参数存储权重，前向通过 PyTorch parametrization 恢复卷积核形状。Muon 只作用于卷积核；AdamW 对照与 Muon 组对其他参数使用相同的固定辅助学习率。权重衰减为零，Muon 使用 match_rms_adamw、Nesterov、0.95 动量和 5 步迭代。
 
-PyTorch 2.9.1 / torchvision 0.24.1 的 cu126 是服务器上的候选组合，安装在独立环境。请先确认官方 Muon 能在 GTX 1080 Ti 上执行一次卷积核更新；驱动、wheel 与 BF16 运算均可能影响运行。
 
 ```bash
 conda create -n muon_official python=3.12 -y
