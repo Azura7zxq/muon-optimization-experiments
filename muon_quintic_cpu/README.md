@@ -15,7 +15,3 @@ python 03_tail/tail.py
 - 02_spectral：记录固定矩阵 diag(9,1,0.1) 的 0–5 步奇异值。另附三次和五次多项式的单步及五步映射对照，可用于报告原理部分。
 - CPU 版本使用确定性全梯度、普通矩阵动量与无 epsilon 的 Frobenius 归一化，零动量返回零。与原始 Muon 对齐的是五次多项式系数和主配置的内层 5 步。训练框架的 Nesterov 混合、权重衰减和形状缩放分别由实际应用设置决定。
 - 03_tail：长尾关联记忆实验比较高频与低频项的学习表现，Muon 对照采用精确 SVD 极因子。
-
-图 9.6.3 的版式参考《动手学深度学习》第 9.6 节
-https://zh.d2l.ai/chapter_optimization/muon.html
-本项目从公式重新计算曲线，绘制经典三次与原作者五次多项式，不含 Polar Express。
