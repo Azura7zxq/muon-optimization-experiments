@@ -1,0 +1,14 @@
+{
+  "method": "adamw",
+  "lr": 0.01,
+  "seed": 121,
+  "epochs": 30,
+  "best_val_accuracy": 0.841,
+  "final_val_accuracy": 0.8398,
+  "device": "cuda",
+  "torch": "2.9.1+cu126",
+  "optimizer": "AdamW",
+  "gpu": "NVIDIA GeForce GTX 1080 Ti",
+  "batch": 128,
+  "workers": 4
+}

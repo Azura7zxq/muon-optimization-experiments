@@ -1,0 +1,15 @@
+{
+  "method": "muon",
+  "lr": 0.01,
+  "seed": 222,
+  "epochs": 30,
+  "best_val_accuracy": 0.8618,
+  "final_val_accuracy": 0.8606,
+  "device": "cuda",
+  "torch": "2.9.1+cu126",
+  "optimizer": "torch.optim.Muon + AdamW",
+  "gpu": "NVIDIA GeForce GTX 1080 Ti",
+  "batch": 128,
+  "workers": 4,
+  "test_accuracy": 0.8529
+}

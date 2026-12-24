@@ -1,0 +1,4 @@
+method,lr,mean_test_accuracy,sample_sd,target_hits,mean_steps_among_hits,mean_seconds_among_hits
+sgd,0.01,0.8262666666666666,0.0022120880030715917,,,
+adamw,0.003,0.8420666666666667,0.0026312227829154177,,,
+muon,0.01,0.8545666666666666,0.0019425069712444786,,,
